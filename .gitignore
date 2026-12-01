@@ -1,0 +1,19 @@
+# Qt build directories
+build/
+**/build-*
+
+# Qt Creator local user settings
+*.pro.user*
+*.autosave
+*.qbs.user*
+CMakeLists.txt.user*
+
+# Compiled binaries and object files
+*.o
+*.obj
+*.exe
+*.app
+moc_*
+ui_*
+qrc_*
+Makefile*
